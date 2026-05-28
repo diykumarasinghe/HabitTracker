@@ -1,0 +1,130 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.HabitTrackerApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <item name="colorPrimary">@color/wellness_primary</item>
+        <item name="colorPrimaryVariant">@color/wellness_primary_dark</item>
+        <item name="colorSecondary">@color/wellness_secondary</item>
+        <item name="colorAccent">@color/wellness_accent</item>
+        <item name="android:colorBackground">@color/wellness_background</item>
+        <item name="colorSurface">@color/wellness_surface</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorOnBackground">@color/wellness_text_primary</item>
+        <item name="colorOnSurface">@color/wellness_text_primary</item>
+        <item name="android:statusBarColor">@color/wellness_primary</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:navigationBarColor">@color/nav_bar_pure_white</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+
+    <style name="Theme.HabitTrackerApp" parent="Base.Theme.HabitTrackerApp" />
+
+    <style name="Theme.HabitTrackerApp.NoActionBar" parent="Base.Theme.HabitTrackerApp">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+    <!-- 🌊 OCEAN THEME -->
+    <style name="Theme.HabitTrackerApp_Ocean" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/ocean_primary</item>
+        <item name="colorPrimaryVariant">@color/ocean_primary_dark</item>
+        <item name="colorSecondary">@color/ocean_secondary</item>
+        <item name="colorAccent">@color/ocean_accent</item>
+        <item name="android:colorBackground">@color/ocean_background</item>
+        <item name="colorSurface">@color/ocean_surface</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorOnBackground">@color/wellness_text_primary</item>
+        <item name="colorOnSurface">@color/wellness_text_primary</item>
+        <item name="android:statusBarColor">@color/ocean_primary</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:navigationBarColor">@color/nav_bar_pure_white</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+
+    <!-- 🌅 SUNSET THEME -->
+    <style name="Theme.HabitTrackerApp_Sunset" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/sunset_primary</item>
+        <item name="colorPrimaryVariant">@color/sunset_primary_dark</item>
+        <item name="colorSecondary">@color/sunset_secondary</item>
+        <item name="colorAccent">@color/sunset_accent</item>
+        <item name="android:colorBackground">@color/sunset_background</item>
+        <item name="colorSurface">@color/sunset_surface</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorOnBackground">@color/wellness_text_primary</item>
+        <item name="colorOnSurface">@color/wellness_text_primary</item>
+        <item name="android:statusBarColor">@color/sunset_primary</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:navigationBarColor">@color/nav_bar_pure_white</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+
+    <!-- 🌲 FOREST THEME -->
+    <style name="Theme.HabitTrackerApp_Forest" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/forest_primary</item>
+        <item name="colorPrimaryVariant">@color/forest_primary_dark</item>
+        <item name="colorSecondary">@color/forest_secondary</item>
+        <item name="colorAccent">@color/forest_accent</item>
+        <item name="android:colorBackground">@color/forest_background</item>
+        <item name="colorSurface">@color/forest_surface</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorOnBackground">@color/wellness_text_primary</item>
+        <item name="colorOnSurface">@color/wellness_text_primary</item>
+        <item name="android:statusBarColor">@color/forest_primary</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:navigationBarColor">@color/nav_bar_pure_white</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+
+    <!-- ⚡ NEON THEME -->
+    <style name="Theme.HabitTrackerApp_Neon" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/neon_primary</item>
+        <item name="colorPrimaryVariant">@color/neon_primary_dark</item>
+        <item name="colorSecondary">@color/neon_secondary</item>
+        <item name="colorAccent">@color/neon_accent</item>
+        <item name="android:colorBackground">@color/neon_background</item>
+        <item name="colorSurface">@color/neon_surface</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorOnBackground">@color/white</item>
+        <item name="colorOnSurface">@color/white</item>
+        <item name="android:statusBarColor">@color/neon_background</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:navigationBarColor">@color/nav_bar_pure_white</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+
+    <!-- 🎨 COSMIC THEME -->
+    <style name="Theme.HabitTrackerApp_Cosmic" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/cosmic_primary</item>
+        <item name="colorPrimaryVariant">@color/cosmic_primary_dark</item>
+        <item name="colorSecondary">@color/cosmic_secondary</item>
+        <item name="colorAccent">@color/cosmic_accent</item>
+        <item name="android:colorBackground">@color/cosmic_background</item>
+        <item name="colorSurface">@color/cosmic_surface</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorOnBackground">@color/wellness_text_primary</item>
+        <item name="colorOnSurface">@color/wellness_text_primary</item>
+        <item name="android:statusBarColor">@color/cosmic_primary</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:navigationBarColor">@color/nav_bar_pure_white</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+
+    <!-- Active Indicator Style for Bottom Navigation -->
+    <style name="ActiveIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/wellness_surface</item>
+        <item name="android:width">64dp</item>
+        <item name="android:height">32dp</item>
+        <item name="shapeAppearance">@style/ActiveIndicatorShape</item>
+    </style>
+
+    <style name="ActiveIndicatorShape" parent="ShapeAppearance.Material3.Corner.Full">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">16dp</item>
+    </style>
+</resources>

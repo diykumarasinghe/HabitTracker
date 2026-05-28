@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    
+    <!-- Background Circle -->
+    <path
+        android:fillColor="@color/wellness_secondary"
+        android:pathData="M100,100 m-90,0 a90,90 0,1 1,180 0 a90,90 0,1 1,-180 0" />
+    
+    <!-- Checkmark -->
+    <path
+        android:fillColor="@color/white"
+        android:pathData="M70,100 L85,115 L130,70"
+        android:strokeWidth="8"
+        android:strokeColor="@color/white"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    
+    <!-- Habit Icons -->
+    <path
+        android:fillColor="@color/white"
+        android:pathData="M50,50 L60,50 L60,60 L50,60 Z" />
+    <path
+        android:fillColor="@color/white"
+        android:pathData="M140,50 L150,50 L150,60 L140,60 Z" />
+    <path
+        android:fillColor="@color/white"
+        android:pathData="M50,140 L60,140 L60,150 L50,150 Z" />
+    <path
+        android:fillColor="@color/white"
+        android:pathData="M140,140 L150,140 L150,150 L140,150 Z" />
+        
+</vector>
+

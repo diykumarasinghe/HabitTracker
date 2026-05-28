@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/habitsFragment">
+
+    <fragment
+        android:id="@+id/habitsFragment"
+        android:name="com.sliit.habitapp.HabitsFragment"
+        android:label="Habits" />
+
+    <fragment
+        android:id="@+id/moodFragment"
+        android:name="com.sliit.habitapp.MoodFragmentEnhanced"
+        android:label="Mood" />
+
+    <fragment
+        android:id="@+id/hydrationFragment"
+        android:name="com.sliit.habitapp.HydrationFragmentEnhanced"
+        android:label="Hydration" />
+
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.sliit.habitapp.SettingsFragment"
+        android:label="Settings" />
+
+    </navigation>
+

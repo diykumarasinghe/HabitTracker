@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/habitsFragment"
+        android:icon="@drawable/ic_habits_plant"
+        android:title="Habits" />
+    <item
+        android:id="@+id/moodFragment"
+        android:icon="@drawable/ic_mood_heart"
+        android:title="Mood" />
+    <item
+        android:id="@+id/hydrationFragment"
+        android:icon="@drawable/ic_hydration"
+        android:title="Hydration" />
+    <item
+        android:id="@+id/settingsFragment"
+        android:icon="@drawable/ic_settings"
+        android:title="Settings" />
+</menu>
+

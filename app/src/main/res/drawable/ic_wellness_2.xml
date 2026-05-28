@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    
+    <!-- Background Circle -->
+    <path
+        android:fillColor="@color/wellness_primary"
+        android:pathData="M100,100 m-90,0 a90,90 0,1 1,180 0 a90,90 0,1 1,-180 0" />
+    
+    <!-- Smiley Face -->
+    <path
+        android:fillColor="@color/white"
+        android:pathData="M100,100 m-60,0 a60,60 0,1 1,120 0 a60,60 0,1 1,-120 0" />
+    
+    <!-- Eyes -->
+    <path
+        android:fillColor="@color/wellness_primary"
+        android:pathData="M75,80 m-8,0 a8,8 0,1 1,16 0 a8,8 0,1 1,-16 0" />
+    <path
+        android:fillColor="@color/wellness_primary"
+        android:pathData="M125,80 m-8,0 a8,8 0,1 1,16 0 a8,8 0,1 1,-16 0" />
+    
+    <!-- Smile -->
+    <path
+        android:pathData="M100,120 Q80,140 100,120 Q120,140 100,120"
+        android:strokeWidth="6"
+        android:strokeColor="@color/wellness_primary"
+        android:strokeLineCap="round"
+        android:fillColor="@android:color/transparent" />
+        
+</vector>

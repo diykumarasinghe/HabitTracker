@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    
+    <!-- Background Circle -->
+    <path
+        android:fillColor="@color/wellness_primary"
+        android:pathData="M100,100 m-90,0 a90,90 0,1 1,180 0 a90,90 0,1 1,-180 0" />
+    
+    <!-- Water Drop -->
+    <path
+        android:fillColor="@color/white"
+        android:pathData="M100,40 Q80,60 100,80 Q120,60 100,40 Z" />
+    
+    <!-- Water Ripples -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M100,100 m-30,0 a30,30 0,1 1,60 0 a30,30 0,1 1,-60 0"
+        android:strokeWidth="4"
+        android:strokeColor="@color/white"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M100,100 m-50,0 a50,50 0,1 1,100 0 a50,50 0,1 1,-100 0"
+        android:strokeWidth="3"
+        android:strokeColor="@color/white"
+        android:strokeLineCap="round" />
+        
+</vector>
+

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/action_theme"
+        android:title="🎨 Themes"
+        android:icon="@drawable/ic_wellness_3"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/action_notifications"
+        android:title="🔔 Notifications"
+        android:icon="@drawable/ic_notifications"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/action_settings"
+        android:title="⚙️ Settings"
+        android:icon="@drawable/settings"
+        app:showAsAction="ifRoom" />
+</menu>
+

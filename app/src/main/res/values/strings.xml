@@ -1,0 +1,100 @@
+<resources>
+    <!-- App Name -->
+    <string name="app_name">HabitTracker</string>
+
+    <!-- Login -->
+    <string name="login">Login</string>
+
+    <!-- Hints -->
+    <string name="hint_title">Title</string>
+    <string name="hint_amount">Amount (LKR)</string>
+    <string name="hint_date">Date (e.g. 2025-04-12)</string>
+
+    <!-- Types -->
+    <string name="income">Income</string>
+    <string name="expense">Expense</string>
+
+    <!-- Buttons -->
+    <string name="save_transaction">Save Transaction</string>
+    <string name="export_json">Export to JSON</string>
+    <string name="export_txt">Export to TXT</string>
+    <string name="view_chart">View Spending Chart</string>
+    <string name="add_transaction">Add Transaction</string>
+    <string name="view_history">View Transaction History</string>
+
+    <!-- Titles -->
+    <string name="transaction_history">Transaction History</string>
+    <string name="set_budget">Set Budget</string>
+    <string name="summary">Summary</string>
+    <string name="settings">Settings</string>
+
+
+    <string name="welcome_title">Welcome to HabitTracker!</string>
+    <string name="welcome_subtitle">Track your habits and build a better lifestyle with ease</string>
+    <string name="get_started">Get Started</string>
+    <string name="sign_in_prompt">Already have an account? Sign in</string>
+
+    <!-- Feature names -->
+    <string name="track_expenses">Track Habits</string>
+    <string name="plan_budget">Set Goals</string>
+    <string name="view_reports">View Progress</string>
+
+    <!-- Content descriptions for accessibility -->
+    <string name="content_desc_finance_logo">HabitTracker Logo</string>
+    <string name="content_desc_expenses">Habit Tracking</string>
+    <string name="content_desc_budget">Goal Setting</string>
+    <string name="content_desc_reports">Progress Reports</string>
+    <string name="content_desc_arrow">Arrow Right</string>
+
+    <!-- Recurring -->
+    <string name="recurring_transaction">Recurring Transaction</string>
+
+    <!-- Notifications -->
+    <string name="budget_warning">Your spending has exceeded the monthly budget!</string>
+
+
+    <string name="spending_by_category">Spending by Category</string>
+    <string name="week">Week</string>
+    <string name="month">Month</string>
+    <string name="year">Year</string>
+    <string name="total_spending">Total Spending</string>
+    <string name="settings_desc">Settings</string>
+    <string name="empty_state_title">No spending data yet</string>
+    <string name="empty_state_desc">Add your first transaction to see your spending breakdown</string>
+    <string name="add_first_transaction">Add First Transaction</string>
+
+    <string-array name="months">
+        <item>January</item>
+        <item>February</item>
+        <item>March</item>
+        <item>April</item>
+        <item>May</item>
+        <item>June</item>
+        <item>July</item>
+        <item>August</item>
+        <item>September</item>
+        <item>October</item>
+        <item>November</item>
+        <item>December</item>
+    </string-array>
+
+    <string name="formatted_balance">Current Balance: LKR %.2f</string>
+    <string name="formatted_income">Income: LKR %.2f</string>
+    <string name="formatted_expenses">Expenses: LKR %.2f</string>
+
+
+    <string name="chart_title">Spending / Income by Category</string>
+    <string name="ccurrent_balance">Current Balance: LKR 0.00</string>
+    <string name="total_income">Income: LKR 0.00</string>
+    <string name="total_expenses">Expenses: LKR 0.00</string>
+    <string name="switch_show_expenses">Show Expenses</string>
+
+
+    <!-- Recurring Type Array -->
+    <string-array name="recurring_type_array">
+        <item>None</item>
+        <item>Daily</item>
+        <item>Weekly</item>
+        <item>Monthly</item>
+    </string-array>
+</resources>
